@@ -11,7 +11,7 @@
    即将数据库的连接功能上移到工具执行。主要用于解决分布式数据库跨库查询的处理.它有哪些特点：
    <ul style='margin-left:60px;'>
    <li>使用derby的sql解析模块，并在此基础上进行修改的（derby 是一款java 实现的数据库，有兴趣可以度娘一下）</li>
-   <li>以API的方式提供调用。例子请参考源码的 org.apache.dearbaby.sj.DearTest </li>
+   <li>以API的方式提供调用。例子请参考源码的 org.apache.dearbaby.join.DearTest </li>
    <li>dearbaby只是一个工具包，不是分库的proxy server。对于dearbaby。他只能面向一个数据库（或一个数据库集群的proxy server）的唯一入口</li>
    <li>通常，被应用作为工具包引入，再使用如JDBC的方式访问数据库集群 </li>
    </ul>
