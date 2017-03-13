@@ -36,7 +36,8 @@
    <strong>有哪些限制：</strong>
    <li>不支持带 * 的sql语句。如： select * from a , select count(*) from a 等都不支持</li>
    <li> sql中的表都必须加上别名。如 select aid,bname from taba,tablb where aid=bid 必须改为 select a.aid  , b.bname   from taba a,tablb b where a.aid=b.bid </li>
-   <li>不支持like 、 exist，而由于order by 会比较占用内存，将也不再支持</li>
+   <li>like的使用有限制，支持 _ % 匹配</li>
+   <li>不支持exist，而由于order by 会比较占用内存，将也不再支持</li>
    <br/><br/> 
    <strong>做了那些优化（详情可见 <a href='https://github.com/hry8310/derbymi/wiki/%E4%BC%98%E5%8C%96%E8%BF%87%E7%A8%8B%E5%88%86%E4%BA%AB'>《优化过程分享》</a>）：</strong>
     <ul style='margin-left:60px;'>
