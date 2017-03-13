@@ -1,5 +1,10 @@
    <strong>为什么叫 dearbaby：</strong>
-  <p>dearbaby 的取名主要有两个方面，的sql解析模块是抄 derby的。。
+  <p>dearbaby 的取名主要有两个方面，
+  <ul style='margin-left:60px;'>
+   <li>(1) dearbaby 的sql解析模块是抄derby的。所以取名时是在derby的名称上添加个别字母而定，</li>
+   <li>(2) 项目花费了很多本来是用来陪孩子的时间，所以取名dearbaby，也是希望那些加班的IT男能够有更多的时间陪伴家人</li>
+   </ul>。
+   </p>
    <strong>dearbaby 是什么：</strong>
    <p>dearbaby 这是跨数据库一个 select 查询语句连接器。
    通过该工具可以将连接查询分割成多个单表查询，再将单表结果集进行连接，
