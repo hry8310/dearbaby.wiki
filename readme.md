@@ -1,4 +1,6 @@
-  <strong>dearbaby 是什么：</strong>
+   <strong>为什么叫 dearbaby：</strong>
+  <p>dearbaby 的取名主要有两个方面，的sql解析模块是抄 derby的。。
+   <strong>dearbaby 是什么：</strong>
    <p>dearbaby 这是跨数据库一个 select 查询语句连接器。
    通过该工具可以将连接查询分割成多个单表查询，再将单表结果集进行连接，
    即将数据库的连接功能上移到工具执行。主要用于解决分布式数据库跨库查询的处理.它有哪些特点：
